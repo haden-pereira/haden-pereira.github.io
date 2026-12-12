@@ -138,6 +138,16 @@ const blogMetadata: BlogPostMetadata[] = [
     tags: ['cybersecurity', 'browser-security', 'web-security', 'browser-isolation', 'zero-trust', 'saas-security'],
     readTime: 6,
   },
+  {
+    id: '13',
+    title: 'PHP2Shell: What the October 2026 PHP Flaws and November Follow-Up Mean for Defenders',
+    slug: 'php2shell-october-2026-follow-up',
+    excerpt: 'PHP2Shell brought engine-level PHP flaws, emergency patches, active exploitation, and a difficult remediation lesson into sharp focus. This guide explains what happened and gives defenders a practical response plan.',
+    author: 'Haden Pereira',
+    date: '2026-12-12',
+    tags: ['PHP', 'PHP2Shell', 'vulnerability management', 'remote code execution', 'incident response', 'patch management'],
+    readTime: 7,
+  },
 ];
 
 // Helper function to load blog content from markdown files
